@@ -1,0 +1,83 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-weight: 500;
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    transition: all 0.2s ease;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Variants */
+.primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.primary:not(:disabled):hover {
+    background-color: var(--color-primary-hover);
+}
+
+.secondary {
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    border-color: var(--color-border);
+}
+
+.secondary:not(:disabled):hover {
+    background-color: var(--color-bg-secondary);
+    border-color: var(--color-text-secondary);
+}
+
+.outline {
+    background-color: transparent;
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.outline:not(:disabled):hover {
+    background-color: rgba(79, 70, 229, 0.05);
+}
+
+/* Sizes */
+.sm {
+    height: 2rem;
+    padding: 0 0.75rem;
+    font-size: 0.875rem;
+}
+
+.md {
+    height: 2.5rem;
+    padding: 0 1rem;
+    font-size: 1rem;
+}
+
+.lg {
+    height: 3rem;
+    padding: 0 1.5rem;
+    font-size: 1.125rem;
+}
+
+/* Loader */
+.loader {
+    width: 1em;
+    height: 1em;
+    border: 2px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: spin 0.75s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
